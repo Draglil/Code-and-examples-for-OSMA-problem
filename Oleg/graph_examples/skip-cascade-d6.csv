@@ -1,0 +1,194 @@
+# family=encoder_decoder width=1 depth=6
+inputs
+id,label,shape
+i0,i0,[16 128]
+
+parameters
+id,label,shape
+p_enc1_weight,p_enc1_weight,[128 128]
+p_enc1_bias,p_enc1_bias,[128]
+p_skip1_weight,p_skip1_weight,[128 128]
+p_skip1_bias,p_skip1_bias,[128]
+p_enc2_weight,p_enc2_weight,[128 128]
+p_enc2_bias,p_enc2_bias,[128]
+p_skip2_weight,p_skip2_weight,[128 128]
+p_skip2_bias,p_skip2_bias,[128]
+p_enc3_weight,p_enc3_weight,[128 128]
+p_enc3_bias,p_enc3_bias,[128]
+p_skip3_weight,p_skip3_weight,[128 128]
+p_skip3_bias,p_skip3_bias,[128]
+p_enc4_weight,p_enc4_weight,[128 128]
+p_enc4_bias,p_enc4_bias,[128]
+p_skip4_weight,p_skip4_weight,[128 128]
+p_skip4_bias,p_skip4_bias,[128]
+p_enc5_weight,p_enc5_weight,[128 128]
+p_enc5_bias,p_enc5_bias,[128]
+p_skip5_weight,p_skip5_weight,[128 128]
+p_skip5_bias,p_skip5_bias,[128]
+p_enc6_weight,p_enc6_weight,[128 128]
+p_enc6_bias,p_enc6_bias,[128]
+p_skip6_weight,p_skip6_weight,[128 128]
+p_skip6_bias,p_skip6_bias,[128]
+p_bridge_weight,p_bridge_weight,[128 128]
+p_bridge_bias,p_bridge_bias,[128]
+p_dec6_weight,p_dec6_weight,[128 128]
+p_dec6_bias,p_dec6_bias,[128]
+p_norm6_average,p_norm6_average,[128 128]
+p_norm6_gamma,p_norm6_gamma,[1 128]
+p_norm6_beta,p_norm6_beta,[1 128]
+p_dec5_weight,p_dec5_weight,[128 128]
+p_dec5_bias,p_dec5_bias,[128]
+p_norm5_average,p_norm5_average,[128 128]
+p_norm5_gamma,p_norm5_gamma,[1 128]
+p_norm5_beta,p_norm5_beta,[1 128]
+p_dec4_weight,p_dec4_weight,[128 128]
+p_dec4_bias,p_dec4_bias,[128]
+p_norm4_average,p_norm4_average,[128 128]
+p_norm4_gamma,p_norm4_gamma,[1 128]
+p_norm4_beta,p_norm4_beta,[1 128]
+p_dec3_weight,p_dec3_weight,[128 128]
+p_dec3_bias,p_dec3_bias,[128]
+p_norm3_average,p_norm3_average,[128 128]
+p_norm3_gamma,p_norm3_gamma,[1 128]
+p_norm3_beta,p_norm3_beta,[1 128]
+p_dec2_weight,p_dec2_weight,[128 128]
+p_dec2_bias,p_dec2_bias,[128]
+p_norm2_average,p_norm2_average,[128 128]
+p_norm2_gamma,p_norm2_gamma,[1 128]
+p_norm2_beta,p_norm2_beta,[1 128]
+p_dec1_weight,p_dec1_weight,[128 128]
+p_dec1_bias,p_dec1_bias,[128]
+p_norm1_average,p_norm1_average,[128 128]
+p_norm1_gamma,p_norm1_gamma,[1 128]
+p_norm1_beta,p_norm1_beta,[1 128]
+
+nodes
+id,optype,label,shape,shape_out
+enc1,MatMulRHS,enc1,[16 128 128],[16 128]
+skip1,MatMulRHS,skip1,[16 128 128],[16 128]
+enc2,MatMulRHS,enc2,[16 128 128],[16 128]
+skip2,MatMulRHS,skip2,[16 128 128],[16 128]
+enc3,MatMulRHS,enc3,[16 128 128],[16 128]
+skip3,MatMulRHS,skip3,[16 128 128],[16 128]
+enc4,MatMulRHS,enc4,[16 128 128],[16 128]
+skip4,MatMulRHS,skip4,[16 128 128],[16 128]
+enc5,MatMulRHS,enc5,[16 128 128],[16 128]
+skip5,MatMulRHS,skip5,[16 128 128],[16 128]
+enc6,MatMulRHS,enc6,[16 128 128],[16 128]
+skip6,MatMulRHS,skip6,[16 128 128],[16 128]
+bridge,MatMulRHS,bridge,[16 128 128],[16 128]
+dec6,MatMulRHS,dec6,[16 128 128],[16 128]
+join6,Add,join6,[16 128],[16 128]
+norm6,LayerNorm,norm6,[16 128],[16 128]
+dec5,MatMulRHS,dec5,[16 128 128],[16 128]
+join5,Add,join5,[16 128],[16 128]
+norm5,LayerNorm,norm5,[16 128],[16 128]
+dec4,MatMulRHS,dec4,[16 128 128],[16 128]
+join4,Add,join4,[16 128],[16 128]
+norm4,LayerNorm,norm4,[16 128],[16 128]
+dec3,MatMulRHS,dec3,[16 128 128],[16 128]
+join3,Add,join3,[16 128],[16 128]
+norm3,LayerNorm,norm3,[16 128],[16 128]
+dec2,MatMulRHS,dec2,[16 128 128],[16 128]
+join2,Add,join2,[16 128],[16 128]
+norm2,LayerNorm,norm2,[16 128],[16 128]
+dec1,MatMulRHS,dec1,[16 128 128],[16 128]
+join1,Add,join1,[16 128],[16 128]
+norm1,LayerNorm,norm1,[16 128],[16 128]
+
+edges
+src,dst
+i0,enc1
+p_enc1_weight,enc1
+p_enc1_bias,enc1
+enc1,skip1
+p_skip1_weight,skip1
+p_skip1_bias,skip1
+enc1,enc2
+p_enc2_weight,enc2
+p_enc2_bias,enc2
+enc2,skip2
+p_skip2_weight,skip2
+p_skip2_bias,skip2
+enc2,enc3
+p_enc3_weight,enc3
+p_enc3_bias,enc3
+enc3,skip3
+p_skip3_weight,skip3
+p_skip3_bias,skip3
+enc3,enc4
+p_enc4_weight,enc4
+p_enc4_bias,enc4
+enc4,skip4
+p_skip4_weight,skip4
+p_skip4_bias,skip4
+enc4,enc5
+p_enc5_weight,enc5
+p_enc5_bias,enc5
+enc5,skip5
+p_skip5_weight,skip5
+p_skip5_bias,skip5
+enc5,enc6
+p_enc6_weight,enc6
+p_enc6_bias,enc6
+enc6,skip6
+p_skip6_weight,skip6
+p_skip6_bias,skip6
+enc6,bridge
+p_bridge_weight,bridge
+p_bridge_bias,bridge
+bridge,dec6
+p_dec6_weight,dec6
+p_dec6_bias,dec6
+dec6,join6
+skip6,join6
+join6,norm6
+p_norm6_average,norm6
+p_norm6_gamma,norm6
+p_norm6_beta,norm6
+norm6,dec5
+p_dec5_weight,dec5
+p_dec5_bias,dec5
+dec5,join5
+skip5,join5
+join5,norm5
+p_norm5_average,norm5
+p_norm5_gamma,norm5
+p_norm5_beta,norm5
+norm5,dec4
+p_dec4_weight,dec4
+p_dec4_bias,dec4
+dec4,join4
+skip4,join4
+join4,norm4
+p_norm4_average,norm4
+p_norm4_gamma,norm4
+p_norm4_beta,norm4
+norm4,dec3
+p_dec3_weight,dec3
+p_dec3_bias,dec3
+dec3,join3
+skip3,join3
+join3,norm3
+p_norm3_average,norm3
+p_norm3_gamma,norm3
+p_norm3_beta,norm3
+norm3,dec2
+p_dec2_weight,dec2
+p_dec2_bias,dec2
+dec2,join2
+skip2,join2
+join2,norm2
+p_norm2_average,norm2
+p_norm2_gamma,norm2
+p_norm2_beta,norm2
+norm2,dec1
+p_dec1_weight,dec1
+p_dec1_bias,dec1
+dec1,join1
+skip1,join1
+join1,norm1
+p_norm1_average,norm1
+p_norm1_gamma,norm1
+p_norm1_beta,norm1
+

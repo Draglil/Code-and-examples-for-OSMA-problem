@@ -1,0 +1,1064 @@
+# family=encoder_decoder width=1 depth=36
+inputs
+id,label,shape
+i0,i0,[16 128]
+
+parameters
+id,label,shape
+p_enc1_weight,p_enc1_weight,[128 128]
+p_enc1_bias,p_enc1_bias,[128]
+p_skip1_weight,p_skip1_weight,[128 128]
+p_skip1_bias,p_skip1_bias,[128]
+p_enc2_weight,p_enc2_weight,[128 128]
+p_enc2_bias,p_enc2_bias,[128]
+p_skip2_weight,p_skip2_weight,[128 128]
+p_skip2_bias,p_skip2_bias,[128]
+p_enc3_weight,p_enc3_weight,[128 128]
+p_enc3_bias,p_enc3_bias,[128]
+p_skip3_weight,p_skip3_weight,[128 128]
+p_skip3_bias,p_skip3_bias,[128]
+p_enc4_weight,p_enc4_weight,[128 128]
+p_enc4_bias,p_enc4_bias,[128]
+p_skip4_weight,p_skip4_weight,[128 128]
+p_skip4_bias,p_skip4_bias,[128]
+p_enc5_weight,p_enc5_weight,[128 128]
+p_enc5_bias,p_enc5_bias,[128]
+p_skip5_weight,p_skip5_weight,[128 128]
+p_skip5_bias,p_skip5_bias,[128]
+p_enc6_weight,p_enc6_weight,[128 128]
+p_enc6_bias,p_enc6_bias,[128]
+p_skip6_weight,p_skip6_weight,[128 128]
+p_skip6_bias,p_skip6_bias,[128]
+p_enc7_weight,p_enc7_weight,[128 128]
+p_enc7_bias,p_enc7_bias,[128]
+p_skip7_weight,p_skip7_weight,[128 128]
+p_skip7_bias,p_skip7_bias,[128]
+p_enc8_weight,p_enc8_weight,[128 128]
+p_enc8_bias,p_enc8_bias,[128]
+p_skip8_weight,p_skip8_weight,[128 128]
+p_skip8_bias,p_skip8_bias,[128]
+p_enc9_weight,p_enc9_weight,[128 128]
+p_enc9_bias,p_enc9_bias,[128]
+p_skip9_weight,p_skip9_weight,[128 128]
+p_skip9_bias,p_skip9_bias,[128]
+p_enc10_weight,p_enc10_weight,[128 128]
+p_enc10_bias,p_enc10_bias,[128]
+p_skip10_weight,p_skip10_weight,[128 128]
+p_skip10_bias,p_skip10_bias,[128]
+p_enc11_weight,p_enc11_weight,[128 128]
+p_enc11_bias,p_enc11_bias,[128]
+p_skip11_weight,p_skip11_weight,[128 128]
+p_skip11_bias,p_skip11_bias,[128]
+p_enc12_weight,p_enc12_weight,[128 128]
+p_enc12_bias,p_enc12_bias,[128]
+p_skip12_weight,p_skip12_weight,[128 128]
+p_skip12_bias,p_skip12_bias,[128]
+p_enc13_weight,p_enc13_weight,[128 128]
+p_enc13_bias,p_enc13_bias,[128]
+p_skip13_weight,p_skip13_weight,[128 128]
+p_skip13_bias,p_skip13_bias,[128]
+p_enc14_weight,p_enc14_weight,[128 128]
+p_enc14_bias,p_enc14_bias,[128]
+p_skip14_weight,p_skip14_weight,[128 128]
+p_skip14_bias,p_skip14_bias,[128]
+p_enc15_weight,p_enc15_weight,[128 128]
+p_enc15_bias,p_enc15_bias,[128]
+p_skip15_weight,p_skip15_weight,[128 128]
+p_skip15_bias,p_skip15_bias,[128]
+p_enc16_weight,p_enc16_weight,[128 128]
+p_enc16_bias,p_enc16_bias,[128]
+p_skip16_weight,p_skip16_weight,[128 128]
+p_skip16_bias,p_skip16_bias,[128]
+p_enc17_weight,p_enc17_weight,[128 128]
+p_enc17_bias,p_enc17_bias,[128]
+p_skip17_weight,p_skip17_weight,[128 128]
+p_skip17_bias,p_skip17_bias,[128]
+p_enc18_weight,p_enc18_weight,[128 128]
+p_enc18_bias,p_enc18_bias,[128]
+p_skip18_weight,p_skip18_weight,[128 128]
+p_skip18_bias,p_skip18_bias,[128]
+p_enc19_weight,p_enc19_weight,[128 128]
+p_enc19_bias,p_enc19_bias,[128]
+p_skip19_weight,p_skip19_weight,[128 128]
+p_skip19_bias,p_skip19_bias,[128]
+p_enc20_weight,p_enc20_weight,[128 128]
+p_enc20_bias,p_enc20_bias,[128]
+p_skip20_weight,p_skip20_weight,[128 128]
+p_skip20_bias,p_skip20_bias,[128]
+p_enc21_weight,p_enc21_weight,[128 128]
+p_enc21_bias,p_enc21_bias,[128]
+p_skip21_weight,p_skip21_weight,[128 128]
+p_skip21_bias,p_skip21_bias,[128]
+p_enc22_weight,p_enc22_weight,[128 128]
+p_enc22_bias,p_enc22_bias,[128]
+p_skip22_weight,p_skip22_weight,[128 128]
+p_skip22_bias,p_skip22_bias,[128]
+p_enc23_weight,p_enc23_weight,[128 128]
+p_enc23_bias,p_enc23_bias,[128]
+p_skip23_weight,p_skip23_weight,[128 128]
+p_skip23_bias,p_skip23_bias,[128]
+p_enc24_weight,p_enc24_weight,[128 128]
+p_enc24_bias,p_enc24_bias,[128]
+p_skip24_weight,p_skip24_weight,[128 128]
+p_skip24_bias,p_skip24_bias,[128]
+p_enc25_weight,p_enc25_weight,[128 128]
+p_enc25_bias,p_enc25_bias,[128]
+p_skip25_weight,p_skip25_weight,[128 128]
+p_skip25_bias,p_skip25_bias,[128]
+p_enc26_weight,p_enc26_weight,[128 128]
+p_enc26_bias,p_enc26_bias,[128]
+p_skip26_weight,p_skip26_weight,[128 128]
+p_skip26_bias,p_skip26_bias,[128]
+p_enc27_weight,p_enc27_weight,[128 128]
+p_enc27_bias,p_enc27_bias,[128]
+p_skip27_weight,p_skip27_weight,[128 128]
+p_skip27_bias,p_skip27_bias,[128]
+p_enc28_weight,p_enc28_weight,[128 128]
+p_enc28_bias,p_enc28_bias,[128]
+p_skip28_weight,p_skip28_weight,[128 128]
+p_skip28_bias,p_skip28_bias,[128]
+p_enc29_weight,p_enc29_weight,[128 128]
+p_enc29_bias,p_enc29_bias,[128]
+p_skip29_weight,p_skip29_weight,[128 128]
+p_skip29_bias,p_skip29_bias,[128]
+p_enc30_weight,p_enc30_weight,[128 128]
+p_enc30_bias,p_enc30_bias,[128]
+p_skip30_weight,p_skip30_weight,[128 128]
+p_skip30_bias,p_skip30_bias,[128]
+p_enc31_weight,p_enc31_weight,[128 128]
+p_enc31_bias,p_enc31_bias,[128]
+p_skip31_weight,p_skip31_weight,[128 128]
+p_skip31_bias,p_skip31_bias,[128]
+p_enc32_weight,p_enc32_weight,[128 128]
+p_enc32_bias,p_enc32_bias,[128]
+p_skip32_weight,p_skip32_weight,[128 128]
+p_skip32_bias,p_skip32_bias,[128]
+p_enc33_weight,p_enc33_weight,[128 128]
+p_enc33_bias,p_enc33_bias,[128]
+p_skip33_weight,p_skip33_weight,[128 128]
+p_skip33_bias,p_skip33_bias,[128]
+p_enc34_weight,p_enc34_weight,[128 128]
+p_enc34_bias,p_enc34_bias,[128]
+p_skip34_weight,p_skip34_weight,[128 128]
+p_skip34_bias,p_skip34_bias,[128]
+p_enc35_weight,p_enc35_weight,[128 128]
+p_enc35_bias,p_enc35_bias,[128]
+p_skip35_weight,p_skip35_weight,[128 128]
+p_skip35_bias,p_skip35_bias,[128]
+p_enc36_weight,p_enc36_weight,[128 128]
+p_enc36_bias,p_enc36_bias,[128]
+p_skip36_weight,p_skip36_weight,[128 128]
+p_skip36_bias,p_skip36_bias,[128]
+p_bridge_weight,p_bridge_weight,[128 128]
+p_bridge_bias,p_bridge_bias,[128]
+p_dec36_weight,p_dec36_weight,[128 128]
+p_dec36_bias,p_dec36_bias,[128]
+p_norm36_average,p_norm36_average,[128 128]
+p_norm36_gamma,p_norm36_gamma,[1 128]
+p_norm36_beta,p_norm36_beta,[1 128]
+p_dec35_weight,p_dec35_weight,[128 128]
+p_dec35_bias,p_dec35_bias,[128]
+p_norm35_average,p_norm35_average,[128 128]
+p_norm35_gamma,p_norm35_gamma,[1 128]
+p_norm35_beta,p_norm35_beta,[1 128]
+p_dec34_weight,p_dec34_weight,[128 128]
+p_dec34_bias,p_dec34_bias,[128]
+p_norm34_average,p_norm34_average,[128 128]
+p_norm34_gamma,p_norm34_gamma,[1 128]
+p_norm34_beta,p_norm34_beta,[1 128]
+p_dec33_weight,p_dec33_weight,[128 128]
+p_dec33_bias,p_dec33_bias,[128]
+p_norm33_average,p_norm33_average,[128 128]
+p_norm33_gamma,p_norm33_gamma,[1 128]
+p_norm33_beta,p_norm33_beta,[1 128]
+p_dec32_weight,p_dec32_weight,[128 128]
+p_dec32_bias,p_dec32_bias,[128]
+p_norm32_average,p_norm32_average,[128 128]
+p_norm32_gamma,p_norm32_gamma,[1 128]
+p_norm32_beta,p_norm32_beta,[1 128]
+p_dec31_weight,p_dec31_weight,[128 128]
+p_dec31_bias,p_dec31_bias,[128]
+p_norm31_average,p_norm31_average,[128 128]
+p_norm31_gamma,p_norm31_gamma,[1 128]
+p_norm31_beta,p_norm31_beta,[1 128]
+p_dec30_weight,p_dec30_weight,[128 128]
+p_dec30_bias,p_dec30_bias,[128]
+p_norm30_average,p_norm30_average,[128 128]
+p_norm30_gamma,p_norm30_gamma,[1 128]
+p_norm30_beta,p_norm30_beta,[1 128]
+p_dec29_weight,p_dec29_weight,[128 128]
+p_dec29_bias,p_dec29_bias,[128]
+p_norm29_average,p_norm29_average,[128 128]
+p_norm29_gamma,p_norm29_gamma,[1 128]
+p_norm29_beta,p_norm29_beta,[1 128]
+p_dec28_weight,p_dec28_weight,[128 128]
+p_dec28_bias,p_dec28_bias,[128]
+p_norm28_average,p_norm28_average,[128 128]
+p_norm28_gamma,p_norm28_gamma,[1 128]
+p_norm28_beta,p_norm28_beta,[1 128]
+p_dec27_weight,p_dec27_weight,[128 128]
+p_dec27_bias,p_dec27_bias,[128]
+p_norm27_average,p_norm27_average,[128 128]
+p_norm27_gamma,p_norm27_gamma,[1 128]
+p_norm27_beta,p_norm27_beta,[1 128]
+p_dec26_weight,p_dec26_weight,[128 128]
+p_dec26_bias,p_dec26_bias,[128]
+p_norm26_average,p_norm26_average,[128 128]
+p_norm26_gamma,p_norm26_gamma,[1 128]
+p_norm26_beta,p_norm26_beta,[1 128]
+p_dec25_weight,p_dec25_weight,[128 128]
+p_dec25_bias,p_dec25_bias,[128]
+p_norm25_average,p_norm25_average,[128 128]
+p_norm25_gamma,p_norm25_gamma,[1 128]
+p_norm25_beta,p_norm25_beta,[1 128]
+p_dec24_weight,p_dec24_weight,[128 128]
+p_dec24_bias,p_dec24_bias,[128]
+p_norm24_average,p_norm24_average,[128 128]
+p_norm24_gamma,p_norm24_gamma,[1 128]
+p_norm24_beta,p_norm24_beta,[1 128]
+p_dec23_weight,p_dec23_weight,[128 128]
+p_dec23_bias,p_dec23_bias,[128]
+p_norm23_average,p_norm23_average,[128 128]
+p_norm23_gamma,p_norm23_gamma,[1 128]
+p_norm23_beta,p_norm23_beta,[1 128]
+p_dec22_weight,p_dec22_weight,[128 128]
+p_dec22_bias,p_dec22_bias,[128]
+p_norm22_average,p_norm22_average,[128 128]
+p_norm22_gamma,p_norm22_gamma,[1 128]
+p_norm22_beta,p_norm22_beta,[1 128]
+p_dec21_weight,p_dec21_weight,[128 128]
+p_dec21_bias,p_dec21_bias,[128]
+p_norm21_average,p_norm21_average,[128 128]
+p_norm21_gamma,p_norm21_gamma,[1 128]
+p_norm21_beta,p_norm21_beta,[1 128]
+p_dec20_weight,p_dec20_weight,[128 128]
+p_dec20_bias,p_dec20_bias,[128]
+p_norm20_average,p_norm20_average,[128 128]
+p_norm20_gamma,p_norm20_gamma,[1 128]
+p_norm20_beta,p_norm20_beta,[1 128]
+p_dec19_weight,p_dec19_weight,[128 128]
+p_dec19_bias,p_dec19_bias,[128]
+p_norm19_average,p_norm19_average,[128 128]
+p_norm19_gamma,p_norm19_gamma,[1 128]
+p_norm19_beta,p_norm19_beta,[1 128]
+p_dec18_weight,p_dec18_weight,[128 128]
+p_dec18_bias,p_dec18_bias,[128]
+p_norm18_average,p_norm18_average,[128 128]
+p_norm18_gamma,p_norm18_gamma,[1 128]
+p_norm18_beta,p_norm18_beta,[1 128]
+p_dec17_weight,p_dec17_weight,[128 128]
+p_dec17_bias,p_dec17_bias,[128]
+p_norm17_average,p_norm17_average,[128 128]
+p_norm17_gamma,p_norm17_gamma,[1 128]
+p_norm17_beta,p_norm17_beta,[1 128]
+p_dec16_weight,p_dec16_weight,[128 128]
+p_dec16_bias,p_dec16_bias,[128]
+p_norm16_average,p_norm16_average,[128 128]
+p_norm16_gamma,p_norm16_gamma,[1 128]
+p_norm16_beta,p_norm16_beta,[1 128]
+p_dec15_weight,p_dec15_weight,[128 128]
+p_dec15_bias,p_dec15_bias,[128]
+p_norm15_average,p_norm15_average,[128 128]
+p_norm15_gamma,p_norm15_gamma,[1 128]
+p_norm15_beta,p_norm15_beta,[1 128]
+p_dec14_weight,p_dec14_weight,[128 128]
+p_dec14_bias,p_dec14_bias,[128]
+p_norm14_average,p_norm14_average,[128 128]
+p_norm14_gamma,p_norm14_gamma,[1 128]
+p_norm14_beta,p_norm14_beta,[1 128]
+p_dec13_weight,p_dec13_weight,[128 128]
+p_dec13_bias,p_dec13_bias,[128]
+p_norm13_average,p_norm13_average,[128 128]
+p_norm13_gamma,p_norm13_gamma,[1 128]
+p_norm13_beta,p_norm13_beta,[1 128]
+p_dec12_weight,p_dec12_weight,[128 128]
+p_dec12_bias,p_dec12_bias,[128]
+p_norm12_average,p_norm12_average,[128 128]
+p_norm12_gamma,p_norm12_gamma,[1 128]
+p_norm12_beta,p_norm12_beta,[1 128]
+p_dec11_weight,p_dec11_weight,[128 128]
+p_dec11_bias,p_dec11_bias,[128]
+p_norm11_average,p_norm11_average,[128 128]
+p_norm11_gamma,p_norm11_gamma,[1 128]
+p_norm11_beta,p_norm11_beta,[1 128]
+p_dec10_weight,p_dec10_weight,[128 128]
+p_dec10_bias,p_dec10_bias,[128]
+p_norm10_average,p_norm10_average,[128 128]
+p_norm10_gamma,p_norm10_gamma,[1 128]
+p_norm10_beta,p_norm10_beta,[1 128]
+p_dec9_weight,p_dec9_weight,[128 128]
+p_dec9_bias,p_dec9_bias,[128]
+p_norm9_average,p_norm9_average,[128 128]
+p_norm9_gamma,p_norm9_gamma,[1 128]
+p_norm9_beta,p_norm9_beta,[1 128]
+p_dec8_weight,p_dec8_weight,[128 128]
+p_dec8_bias,p_dec8_bias,[128]
+p_norm8_average,p_norm8_average,[128 128]
+p_norm8_gamma,p_norm8_gamma,[1 128]
+p_norm8_beta,p_norm8_beta,[1 128]
+p_dec7_weight,p_dec7_weight,[128 128]
+p_dec7_bias,p_dec7_bias,[128]
+p_norm7_average,p_norm7_average,[128 128]
+p_norm7_gamma,p_norm7_gamma,[1 128]
+p_norm7_beta,p_norm7_beta,[1 128]
+p_dec6_weight,p_dec6_weight,[128 128]
+p_dec6_bias,p_dec6_bias,[128]
+p_norm6_average,p_norm6_average,[128 128]
+p_norm6_gamma,p_norm6_gamma,[1 128]
+p_norm6_beta,p_norm6_beta,[1 128]
+p_dec5_weight,p_dec5_weight,[128 128]
+p_dec5_bias,p_dec5_bias,[128]
+p_norm5_average,p_norm5_average,[128 128]
+p_norm5_gamma,p_norm5_gamma,[1 128]
+p_norm5_beta,p_norm5_beta,[1 128]
+p_dec4_weight,p_dec4_weight,[128 128]
+p_dec4_bias,p_dec4_bias,[128]
+p_norm4_average,p_norm4_average,[128 128]
+p_norm4_gamma,p_norm4_gamma,[1 128]
+p_norm4_beta,p_norm4_beta,[1 128]
+p_dec3_weight,p_dec3_weight,[128 128]
+p_dec3_bias,p_dec3_bias,[128]
+p_norm3_average,p_norm3_average,[128 128]
+p_norm3_gamma,p_norm3_gamma,[1 128]
+p_norm3_beta,p_norm3_beta,[1 128]
+p_dec2_weight,p_dec2_weight,[128 128]
+p_dec2_bias,p_dec2_bias,[128]
+p_norm2_average,p_norm2_average,[128 128]
+p_norm2_gamma,p_norm2_gamma,[1 128]
+p_norm2_beta,p_norm2_beta,[1 128]
+p_dec1_weight,p_dec1_weight,[128 128]
+p_dec1_bias,p_dec1_bias,[128]
+p_norm1_average,p_norm1_average,[128 128]
+p_norm1_gamma,p_norm1_gamma,[1 128]
+p_norm1_beta,p_norm1_beta,[1 128]
+
+nodes
+id,optype,label,shape,shape_out
+enc1,MatMulRHS,enc1,[16 128 128],[16 128]
+skip1,MatMulRHS,skip1,[16 128 128],[16 128]
+enc2,MatMulRHS,enc2,[16 128 128],[16 128]
+skip2,MatMulRHS,skip2,[16 128 128],[16 128]
+enc3,MatMulRHS,enc3,[16 128 128],[16 128]
+skip3,MatMulRHS,skip3,[16 128 128],[16 128]
+enc4,MatMulRHS,enc4,[16 128 128],[16 128]
+skip4,MatMulRHS,skip4,[16 128 128],[16 128]
+enc5,MatMulRHS,enc5,[16 128 128],[16 128]
+skip5,MatMulRHS,skip5,[16 128 128],[16 128]
+enc6,MatMulRHS,enc6,[16 128 128],[16 128]
+skip6,MatMulRHS,skip6,[16 128 128],[16 128]
+enc7,MatMulRHS,enc7,[16 128 128],[16 128]
+skip7,MatMulRHS,skip7,[16 128 128],[16 128]
+enc8,MatMulRHS,enc8,[16 128 128],[16 128]
+skip8,MatMulRHS,skip8,[16 128 128],[16 128]
+enc9,MatMulRHS,enc9,[16 128 128],[16 128]
+skip9,MatMulRHS,skip9,[16 128 128],[16 128]
+enc10,MatMulRHS,enc10,[16 128 128],[16 128]
+skip10,MatMulRHS,skip10,[16 128 128],[16 128]
+enc11,MatMulRHS,enc11,[16 128 128],[16 128]
+skip11,MatMulRHS,skip11,[16 128 128],[16 128]
+enc12,MatMulRHS,enc12,[16 128 128],[16 128]
+skip12,MatMulRHS,skip12,[16 128 128],[16 128]
+enc13,MatMulRHS,enc13,[16 128 128],[16 128]
+skip13,MatMulRHS,skip13,[16 128 128],[16 128]
+enc14,MatMulRHS,enc14,[16 128 128],[16 128]
+skip14,MatMulRHS,skip14,[16 128 128],[16 128]
+enc15,MatMulRHS,enc15,[16 128 128],[16 128]
+skip15,MatMulRHS,skip15,[16 128 128],[16 128]
+enc16,MatMulRHS,enc16,[16 128 128],[16 128]
+skip16,MatMulRHS,skip16,[16 128 128],[16 128]
+enc17,MatMulRHS,enc17,[16 128 128],[16 128]
+skip17,MatMulRHS,skip17,[16 128 128],[16 128]
+enc18,MatMulRHS,enc18,[16 128 128],[16 128]
+skip18,MatMulRHS,skip18,[16 128 128],[16 128]
+enc19,MatMulRHS,enc19,[16 128 128],[16 128]
+skip19,MatMulRHS,skip19,[16 128 128],[16 128]
+enc20,MatMulRHS,enc20,[16 128 128],[16 128]
+skip20,MatMulRHS,skip20,[16 128 128],[16 128]
+enc21,MatMulRHS,enc21,[16 128 128],[16 128]
+skip21,MatMulRHS,skip21,[16 128 128],[16 128]
+enc22,MatMulRHS,enc22,[16 128 128],[16 128]
+skip22,MatMulRHS,skip22,[16 128 128],[16 128]
+enc23,MatMulRHS,enc23,[16 128 128],[16 128]
+skip23,MatMulRHS,skip23,[16 128 128],[16 128]
+enc24,MatMulRHS,enc24,[16 128 128],[16 128]
+skip24,MatMulRHS,skip24,[16 128 128],[16 128]
+enc25,MatMulRHS,enc25,[16 128 128],[16 128]
+skip25,MatMulRHS,skip25,[16 128 128],[16 128]
+enc26,MatMulRHS,enc26,[16 128 128],[16 128]
+skip26,MatMulRHS,skip26,[16 128 128],[16 128]
+enc27,MatMulRHS,enc27,[16 128 128],[16 128]
+skip27,MatMulRHS,skip27,[16 128 128],[16 128]
+enc28,MatMulRHS,enc28,[16 128 128],[16 128]
+skip28,MatMulRHS,skip28,[16 128 128],[16 128]
+enc29,MatMulRHS,enc29,[16 128 128],[16 128]
+skip29,MatMulRHS,skip29,[16 128 128],[16 128]
+enc30,MatMulRHS,enc30,[16 128 128],[16 128]
+skip30,MatMulRHS,skip30,[16 128 128],[16 128]
+enc31,MatMulRHS,enc31,[16 128 128],[16 128]
+skip31,MatMulRHS,skip31,[16 128 128],[16 128]
+enc32,MatMulRHS,enc32,[16 128 128],[16 128]
+skip32,MatMulRHS,skip32,[16 128 128],[16 128]
+enc33,MatMulRHS,enc33,[16 128 128],[16 128]
+skip33,MatMulRHS,skip33,[16 128 128],[16 128]
+enc34,MatMulRHS,enc34,[16 128 128],[16 128]
+skip34,MatMulRHS,skip34,[16 128 128],[16 128]
+enc35,MatMulRHS,enc35,[16 128 128],[16 128]
+skip35,MatMulRHS,skip35,[16 128 128],[16 128]
+enc36,MatMulRHS,enc36,[16 128 128],[16 128]
+skip36,MatMulRHS,skip36,[16 128 128],[16 128]
+bridge,MatMulRHS,bridge,[16 128 128],[16 128]
+dec36,MatMulRHS,dec36,[16 128 128],[16 128]
+join36,Add,join36,[16 128],[16 128]
+norm36,LayerNorm,norm36,[16 128],[16 128]
+dec35,MatMulRHS,dec35,[16 128 128],[16 128]
+join35,Add,join35,[16 128],[16 128]
+norm35,LayerNorm,norm35,[16 128],[16 128]
+dec34,MatMulRHS,dec34,[16 128 128],[16 128]
+join34,Add,join34,[16 128],[16 128]
+norm34,LayerNorm,norm34,[16 128],[16 128]
+dec33,MatMulRHS,dec33,[16 128 128],[16 128]
+join33,Add,join33,[16 128],[16 128]
+norm33,LayerNorm,norm33,[16 128],[16 128]
+dec32,MatMulRHS,dec32,[16 128 128],[16 128]
+join32,Add,join32,[16 128],[16 128]
+norm32,LayerNorm,norm32,[16 128],[16 128]
+dec31,MatMulRHS,dec31,[16 128 128],[16 128]
+join31,Add,join31,[16 128],[16 128]
+norm31,LayerNorm,norm31,[16 128],[16 128]
+dec30,MatMulRHS,dec30,[16 128 128],[16 128]
+join30,Add,join30,[16 128],[16 128]
+norm30,LayerNorm,norm30,[16 128],[16 128]
+dec29,MatMulRHS,dec29,[16 128 128],[16 128]
+join29,Add,join29,[16 128],[16 128]
+norm29,LayerNorm,norm29,[16 128],[16 128]
+dec28,MatMulRHS,dec28,[16 128 128],[16 128]
+join28,Add,join28,[16 128],[16 128]
+norm28,LayerNorm,norm28,[16 128],[16 128]
+dec27,MatMulRHS,dec27,[16 128 128],[16 128]
+join27,Add,join27,[16 128],[16 128]
+norm27,LayerNorm,norm27,[16 128],[16 128]
+dec26,MatMulRHS,dec26,[16 128 128],[16 128]
+join26,Add,join26,[16 128],[16 128]
+norm26,LayerNorm,norm26,[16 128],[16 128]
+dec25,MatMulRHS,dec25,[16 128 128],[16 128]
+join25,Add,join25,[16 128],[16 128]
+norm25,LayerNorm,norm25,[16 128],[16 128]
+dec24,MatMulRHS,dec24,[16 128 128],[16 128]
+join24,Add,join24,[16 128],[16 128]
+norm24,LayerNorm,norm24,[16 128],[16 128]
+dec23,MatMulRHS,dec23,[16 128 128],[16 128]
+join23,Add,join23,[16 128],[16 128]
+norm23,LayerNorm,norm23,[16 128],[16 128]
+dec22,MatMulRHS,dec22,[16 128 128],[16 128]
+join22,Add,join22,[16 128],[16 128]
+norm22,LayerNorm,norm22,[16 128],[16 128]
+dec21,MatMulRHS,dec21,[16 128 128],[16 128]
+join21,Add,join21,[16 128],[16 128]
+norm21,LayerNorm,norm21,[16 128],[16 128]
+dec20,MatMulRHS,dec20,[16 128 128],[16 128]
+join20,Add,join20,[16 128],[16 128]
+norm20,LayerNorm,norm20,[16 128],[16 128]
+dec19,MatMulRHS,dec19,[16 128 128],[16 128]
+join19,Add,join19,[16 128],[16 128]
+norm19,LayerNorm,norm19,[16 128],[16 128]
+dec18,MatMulRHS,dec18,[16 128 128],[16 128]
+join18,Add,join18,[16 128],[16 128]
+norm18,LayerNorm,norm18,[16 128],[16 128]
+dec17,MatMulRHS,dec17,[16 128 128],[16 128]
+join17,Add,join17,[16 128],[16 128]
+norm17,LayerNorm,norm17,[16 128],[16 128]
+dec16,MatMulRHS,dec16,[16 128 128],[16 128]
+join16,Add,join16,[16 128],[16 128]
+norm16,LayerNorm,norm16,[16 128],[16 128]
+dec15,MatMulRHS,dec15,[16 128 128],[16 128]
+join15,Add,join15,[16 128],[16 128]
+norm15,LayerNorm,norm15,[16 128],[16 128]
+dec14,MatMulRHS,dec14,[16 128 128],[16 128]
+join14,Add,join14,[16 128],[16 128]
+norm14,LayerNorm,norm14,[16 128],[16 128]
+dec13,MatMulRHS,dec13,[16 128 128],[16 128]
+join13,Add,join13,[16 128],[16 128]
+norm13,LayerNorm,norm13,[16 128],[16 128]
+dec12,MatMulRHS,dec12,[16 128 128],[16 128]
+join12,Add,join12,[16 128],[16 128]
+norm12,LayerNorm,norm12,[16 128],[16 128]
+dec11,MatMulRHS,dec11,[16 128 128],[16 128]
+join11,Add,join11,[16 128],[16 128]
+norm11,LayerNorm,norm11,[16 128],[16 128]
+dec10,MatMulRHS,dec10,[16 128 128],[16 128]
+join10,Add,join10,[16 128],[16 128]
+norm10,LayerNorm,norm10,[16 128],[16 128]
+dec9,MatMulRHS,dec9,[16 128 128],[16 128]
+join9,Add,join9,[16 128],[16 128]
+norm9,LayerNorm,norm9,[16 128],[16 128]
+dec8,MatMulRHS,dec8,[16 128 128],[16 128]
+join8,Add,join8,[16 128],[16 128]
+norm8,LayerNorm,norm8,[16 128],[16 128]
+dec7,MatMulRHS,dec7,[16 128 128],[16 128]
+join7,Add,join7,[16 128],[16 128]
+norm7,LayerNorm,norm7,[16 128],[16 128]
+dec6,MatMulRHS,dec6,[16 128 128],[16 128]
+join6,Add,join6,[16 128],[16 128]
+norm6,LayerNorm,norm6,[16 128],[16 128]
+dec5,MatMulRHS,dec5,[16 128 128],[16 128]
+join5,Add,join5,[16 128],[16 128]
+norm5,LayerNorm,norm5,[16 128],[16 128]
+dec4,MatMulRHS,dec4,[16 128 128],[16 128]
+join4,Add,join4,[16 128],[16 128]
+norm4,LayerNorm,norm4,[16 128],[16 128]
+dec3,MatMulRHS,dec3,[16 128 128],[16 128]
+join3,Add,join3,[16 128],[16 128]
+norm3,LayerNorm,norm3,[16 128],[16 128]
+dec2,MatMulRHS,dec2,[16 128 128],[16 128]
+join2,Add,join2,[16 128],[16 128]
+norm2,LayerNorm,norm2,[16 128],[16 128]
+dec1,MatMulRHS,dec1,[16 128 128],[16 128]
+join1,Add,join1,[16 128],[16 128]
+norm1,LayerNorm,norm1,[16 128],[16 128]
+
+edges
+src,dst
+i0,enc1
+p_enc1_weight,enc1
+p_enc1_bias,enc1
+enc1,skip1
+p_skip1_weight,skip1
+p_skip1_bias,skip1
+enc1,enc2
+p_enc2_weight,enc2
+p_enc2_bias,enc2
+enc2,skip2
+p_skip2_weight,skip2
+p_skip2_bias,skip2
+enc2,enc3
+p_enc3_weight,enc3
+p_enc3_bias,enc3
+enc3,skip3
+p_skip3_weight,skip3
+p_skip3_bias,skip3
+enc3,enc4
+p_enc4_weight,enc4
+p_enc4_bias,enc4
+enc4,skip4
+p_skip4_weight,skip4
+p_skip4_bias,skip4
+enc4,enc5
+p_enc5_weight,enc5
+p_enc5_bias,enc5
+enc5,skip5
+p_skip5_weight,skip5
+p_skip5_bias,skip5
+enc5,enc6
+p_enc6_weight,enc6
+p_enc6_bias,enc6
+enc6,skip6
+p_skip6_weight,skip6
+p_skip6_bias,skip6
+enc6,enc7
+p_enc7_weight,enc7
+p_enc7_bias,enc7
+enc7,skip7
+p_skip7_weight,skip7
+p_skip7_bias,skip7
+enc7,enc8
+p_enc8_weight,enc8
+p_enc8_bias,enc8
+enc8,skip8
+p_skip8_weight,skip8
+p_skip8_bias,skip8
+enc8,enc9
+p_enc9_weight,enc9
+p_enc9_bias,enc9
+enc9,skip9
+p_skip9_weight,skip9
+p_skip9_bias,skip9
+enc9,enc10
+p_enc10_weight,enc10
+p_enc10_bias,enc10
+enc10,skip10
+p_skip10_weight,skip10
+p_skip10_bias,skip10
+enc10,enc11
+p_enc11_weight,enc11
+p_enc11_bias,enc11
+enc11,skip11
+p_skip11_weight,skip11
+p_skip11_bias,skip11
+enc11,enc12
+p_enc12_weight,enc12
+p_enc12_bias,enc12
+enc12,skip12
+p_skip12_weight,skip12
+p_skip12_bias,skip12
+enc12,enc13
+p_enc13_weight,enc13
+p_enc13_bias,enc13
+enc13,skip13
+p_skip13_weight,skip13
+p_skip13_bias,skip13
+enc13,enc14
+p_enc14_weight,enc14
+p_enc14_bias,enc14
+enc14,skip14
+p_skip14_weight,skip14
+p_skip14_bias,skip14
+enc14,enc15
+p_enc15_weight,enc15
+p_enc15_bias,enc15
+enc15,skip15
+p_skip15_weight,skip15
+p_skip15_bias,skip15
+enc15,enc16
+p_enc16_weight,enc16
+p_enc16_bias,enc16
+enc16,skip16
+p_skip16_weight,skip16
+p_skip16_bias,skip16
+enc16,enc17
+p_enc17_weight,enc17
+p_enc17_bias,enc17
+enc17,skip17
+p_skip17_weight,skip17
+p_skip17_bias,skip17
+enc17,enc18
+p_enc18_weight,enc18
+p_enc18_bias,enc18
+enc18,skip18
+p_skip18_weight,skip18
+p_skip18_bias,skip18
+enc18,enc19
+p_enc19_weight,enc19
+p_enc19_bias,enc19
+enc19,skip19
+p_skip19_weight,skip19
+p_skip19_bias,skip19
+enc19,enc20
+p_enc20_weight,enc20
+p_enc20_bias,enc20
+enc20,skip20
+p_skip20_weight,skip20
+p_skip20_bias,skip20
+enc20,enc21
+p_enc21_weight,enc21
+p_enc21_bias,enc21
+enc21,skip21
+p_skip21_weight,skip21
+p_skip21_bias,skip21
+enc21,enc22
+p_enc22_weight,enc22
+p_enc22_bias,enc22
+enc22,skip22
+p_skip22_weight,skip22
+p_skip22_bias,skip22
+enc22,enc23
+p_enc23_weight,enc23
+p_enc23_bias,enc23
+enc23,skip23
+p_skip23_weight,skip23
+p_skip23_bias,skip23
+enc23,enc24
+p_enc24_weight,enc24
+p_enc24_bias,enc24
+enc24,skip24
+p_skip24_weight,skip24
+p_skip24_bias,skip24
+enc24,enc25
+p_enc25_weight,enc25
+p_enc25_bias,enc25
+enc25,skip25
+p_skip25_weight,skip25
+p_skip25_bias,skip25
+enc25,enc26
+p_enc26_weight,enc26
+p_enc26_bias,enc26
+enc26,skip26
+p_skip26_weight,skip26
+p_skip26_bias,skip26
+enc26,enc27
+p_enc27_weight,enc27
+p_enc27_bias,enc27
+enc27,skip27
+p_skip27_weight,skip27
+p_skip27_bias,skip27
+enc27,enc28
+p_enc28_weight,enc28
+p_enc28_bias,enc28
+enc28,skip28
+p_skip28_weight,skip28
+p_skip28_bias,skip28
+enc28,enc29
+p_enc29_weight,enc29
+p_enc29_bias,enc29
+enc29,skip29
+p_skip29_weight,skip29
+p_skip29_bias,skip29
+enc29,enc30
+p_enc30_weight,enc30
+p_enc30_bias,enc30
+enc30,skip30
+p_skip30_weight,skip30
+p_skip30_bias,skip30
+enc30,enc31
+p_enc31_weight,enc31
+p_enc31_bias,enc31
+enc31,skip31
+p_skip31_weight,skip31
+p_skip31_bias,skip31
+enc31,enc32
+p_enc32_weight,enc32
+p_enc32_bias,enc32
+enc32,skip32
+p_skip32_weight,skip32
+p_skip32_bias,skip32
+enc32,enc33
+p_enc33_weight,enc33
+p_enc33_bias,enc33
+enc33,skip33
+p_skip33_weight,skip33
+p_skip33_bias,skip33
+enc33,enc34
+p_enc34_weight,enc34
+p_enc34_bias,enc34
+enc34,skip34
+p_skip34_weight,skip34
+p_skip34_bias,skip34
+enc34,enc35
+p_enc35_weight,enc35
+p_enc35_bias,enc35
+enc35,skip35
+p_skip35_weight,skip35
+p_skip35_bias,skip35
+enc35,enc36
+p_enc36_weight,enc36
+p_enc36_bias,enc36
+enc36,skip36
+p_skip36_weight,skip36
+p_skip36_bias,skip36
+enc36,bridge
+p_bridge_weight,bridge
+p_bridge_bias,bridge
+bridge,dec36
+p_dec36_weight,dec36
+p_dec36_bias,dec36
+dec36,join36
+skip36,join36
+join36,norm36
+p_norm36_average,norm36
+p_norm36_gamma,norm36
+p_norm36_beta,norm36
+norm36,dec35
+p_dec35_weight,dec35
+p_dec35_bias,dec35
+dec35,join35
+skip35,join35
+join35,norm35
+p_norm35_average,norm35
+p_norm35_gamma,norm35
+p_norm35_beta,norm35
+norm35,dec34
+p_dec34_weight,dec34
+p_dec34_bias,dec34
+dec34,join34
+skip34,join34
+join34,norm34
+p_norm34_average,norm34
+p_norm34_gamma,norm34
+p_norm34_beta,norm34
+norm34,dec33
+p_dec33_weight,dec33
+p_dec33_bias,dec33
+dec33,join33
+skip33,join33
+join33,norm33
+p_norm33_average,norm33
+p_norm33_gamma,norm33
+p_norm33_beta,norm33
+norm33,dec32
+p_dec32_weight,dec32
+p_dec32_bias,dec32
+dec32,join32
+skip32,join32
+join32,norm32
+p_norm32_average,norm32
+p_norm32_gamma,norm32
+p_norm32_beta,norm32
+norm32,dec31
+p_dec31_weight,dec31
+p_dec31_bias,dec31
+dec31,join31
+skip31,join31
+join31,norm31
+p_norm31_average,norm31
+p_norm31_gamma,norm31
+p_norm31_beta,norm31
+norm31,dec30
+p_dec30_weight,dec30
+p_dec30_bias,dec30
+dec30,join30
+skip30,join30
+join30,norm30
+p_norm30_average,norm30
+p_norm30_gamma,norm30
+p_norm30_beta,norm30
+norm30,dec29
+p_dec29_weight,dec29
+p_dec29_bias,dec29
+dec29,join29
+skip29,join29
+join29,norm29
+p_norm29_average,norm29
+p_norm29_gamma,norm29
+p_norm29_beta,norm29
+norm29,dec28
+p_dec28_weight,dec28
+p_dec28_bias,dec28
+dec28,join28
+skip28,join28
+join28,norm28
+p_norm28_average,norm28
+p_norm28_gamma,norm28
+p_norm28_beta,norm28
+norm28,dec27
+p_dec27_weight,dec27
+p_dec27_bias,dec27
+dec27,join27
+skip27,join27
+join27,norm27
+p_norm27_average,norm27
+p_norm27_gamma,norm27
+p_norm27_beta,norm27
+norm27,dec26
+p_dec26_weight,dec26
+p_dec26_bias,dec26
+dec26,join26
+skip26,join26
+join26,norm26
+p_norm26_average,norm26
+p_norm26_gamma,norm26
+p_norm26_beta,norm26
+norm26,dec25
+p_dec25_weight,dec25
+p_dec25_bias,dec25
+dec25,join25
+skip25,join25
+join25,norm25
+p_norm25_average,norm25
+p_norm25_gamma,norm25
+p_norm25_beta,norm25
+norm25,dec24
+p_dec24_weight,dec24
+p_dec24_bias,dec24
+dec24,join24
+skip24,join24
+join24,norm24
+p_norm24_average,norm24
+p_norm24_gamma,norm24
+p_norm24_beta,norm24
+norm24,dec23
+p_dec23_weight,dec23
+p_dec23_bias,dec23
+dec23,join23
+skip23,join23
+join23,norm23
+p_norm23_average,norm23
+p_norm23_gamma,norm23
+p_norm23_beta,norm23
+norm23,dec22
+p_dec22_weight,dec22
+p_dec22_bias,dec22
+dec22,join22
+skip22,join22
+join22,norm22
+p_norm22_average,norm22
+p_norm22_gamma,norm22
+p_norm22_beta,norm22
+norm22,dec21
+p_dec21_weight,dec21
+p_dec21_bias,dec21
+dec21,join21
+skip21,join21
+join21,norm21
+p_norm21_average,norm21
+p_norm21_gamma,norm21
+p_norm21_beta,norm21
+norm21,dec20
+p_dec20_weight,dec20
+p_dec20_bias,dec20
+dec20,join20
+skip20,join20
+join20,norm20
+p_norm20_average,norm20
+p_norm20_gamma,norm20
+p_norm20_beta,norm20
+norm20,dec19
+p_dec19_weight,dec19
+p_dec19_bias,dec19
+dec19,join19
+skip19,join19
+join19,norm19
+p_norm19_average,norm19
+p_norm19_gamma,norm19
+p_norm19_beta,norm19
+norm19,dec18
+p_dec18_weight,dec18
+p_dec18_bias,dec18
+dec18,join18
+skip18,join18
+join18,norm18
+p_norm18_average,norm18
+p_norm18_gamma,norm18
+p_norm18_beta,norm18
+norm18,dec17
+p_dec17_weight,dec17
+p_dec17_bias,dec17
+dec17,join17
+skip17,join17
+join17,norm17
+p_norm17_average,norm17
+p_norm17_gamma,norm17
+p_norm17_beta,norm17
+norm17,dec16
+p_dec16_weight,dec16
+p_dec16_bias,dec16
+dec16,join16
+skip16,join16
+join16,norm16
+p_norm16_average,norm16
+p_norm16_gamma,norm16
+p_norm16_beta,norm16
+norm16,dec15
+p_dec15_weight,dec15
+p_dec15_bias,dec15
+dec15,join15
+skip15,join15
+join15,norm15
+p_norm15_average,norm15
+p_norm15_gamma,norm15
+p_norm15_beta,norm15
+norm15,dec14
+p_dec14_weight,dec14
+p_dec14_bias,dec14
+dec14,join14
+skip14,join14
+join14,norm14
+p_norm14_average,norm14
+p_norm14_gamma,norm14
+p_norm14_beta,norm14
+norm14,dec13
+p_dec13_weight,dec13
+p_dec13_bias,dec13
+dec13,join13
+skip13,join13
+join13,norm13
+p_norm13_average,norm13
+p_norm13_gamma,norm13
+p_norm13_beta,norm13
+norm13,dec12
+p_dec12_weight,dec12
+p_dec12_bias,dec12
+dec12,join12
+skip12,join12
+join12,norm12
+p_norm12_average,norm12
+p_norm12_gamma,norm12
+p_norm12_beta,norm12
+norm12,dec11
+p_dec11_weight,dec11
+p_dec11_bias,dec11
+dec11,join11
+skip11,join11
+join11,norm11
+p_norm11_average,norm11
+p_norm11_gamma,norm11
+p_norm11_beta,norm11
+norm11,dec10
+p_dec10_weight,dec10
+p_dec10_bias,dec10
+dec10,join10
+skip10,join10
+join10,norm10
+p_norm10_average,norm10
+p_norm10_gamma,norm10
+p_norm10_beta,norm10
+norm10,dec9
+p_dec9_weight,dec9
+p_dec9_bias,dec9
+dec9,join9
+skip9,join9
+join9,norm9
+p_norm9_average,norm9
+p_norm9_gamma,norm9
+p_norm9_beta,norm9
+norm9,dec8
+p_dec8_weight,dec8
+p_dec8_bias,dec8
+dec8,join8
+skip8,join8
+join8,norm8
+p_norm8_average,norm8
+p_norm8_gamma,norm8
+p_norm8_beta,norm8
+norm8,dec7
+p_dec7_weight,dec7
+p_dec7_bias,dec7
+dec7,join7
+skip7,join7
+join7,norm7
+p_norm7_average,norm7
+p_norm7_gamma,norm7
+p_norm7_beta,norm7
+norm7,dec6
+p_dec6_weight,dec6
+p_dec6_bias,dec6
+dec6,join6
+skip6,join6
+join6,norm6
+p_norm6_average,norm6
+p_norm6_gamma,norm6
+p_norm6_beta,norm6
+norm6,dec5
+p_dec5_weight,dec5
+p_dec5_bias,dec5
+dec5,join5
+skip5,join5
+join5,norm5
+p_norm5_average,norm5
+p_norm5_gamma,norm5
+p_norm5_beta,norm5
+norm5,dec4
+p_dec4_weight,dec4
+p_dec4_bias,dec4
+dec4,join4
+skip4,join4
+join4,norm4
+p_norm4_average,norm4
+p_norm4_gamma,norm4
+p_norm4_beta,norm4
+norm4,dec3
+p_dec3_weight,dec3
+p_dec3_bias,dec3
+dec3,join3
+skip3,join3
+join3,norm3
+p_norm3_average,norm3
+p_norm3_gamma,norm3
+p_norm3_beta,norm3
+norm3,dec2
+p_dec2_weight,dec2
+p_dec2_bias,dec2
+dec2,join2
+skip2,join2
+join2,norm2
+p_norm2_average,norm2
+p_norm2_gamma,norm2
+p_norm2_beta,norm2
+norm2,dec1
+p_dec1_weight,dec1
+p_dec1_bias,dec1
+dec1,join1
+skip1,join1
+join1,norm1
+p_norm1_average,norm1
+p_norm1_gamma,norm1
+p_norm1_beta,norm1
+

@@ -1,0 +1,49 @@
+# family=encoder_decoder width=1 depth=1
+inputs
+id,label,shape
+i0,i0,[16 128]
+
+parameters
+id,label,shape
+p_enc1_weight,p_enc1_weight,[128 128]
+p_enc1_bias,p_enc1_bias,[128]
+p_skip1_weight,p_skip1_weight,[128 128]
+p_skip1_bias,p_skip1_bias,[128]
+p_bridge_weight,p_bridge_weight,[128 128]
+p_bridge_bias,p_bridge_bias,[128]
+p_dec1_weight,p_dec1_weight,[128 128]
+p_dec1_bias,p_dec1_bias,[128]
+p_norm1_average,p_norm1_average,[128 128]
+p_norm1_gamma,p_norm1_gamma,[1 128]
+p_norm1_beta,p_norm1_beta,[1 128]
+
+nodes
+id,optype,label,shape,shape_out
+enc1,MatMulRHS,enc1,[16 128 128],[16 128]
+skip1,MatMulRHS,skip1,[16 128 128],[16 128]
+bridge,MatMulRHS,bridge,[16 128 128],[16 128]
+dec1,MatMulRHS,dec1,[16 128 128],[16 128]
+join1,Add,join1,[16 128],[16 128]
+norm1,LayerNorm,norm1,[16 128],[16 128]
+
+edges
+src,dst
+i0,enc1
+p_enc1_weight,enc1
+p_enc1_bias,enc1
+enc1,skip1
+p_skip1_weight,skip1
+p_skip1_bias,skip1
+enc1,bridge
+p_bridge_weight,bridge
+p_bridge_bias,bridge
+bridge,dec1
+p_dec1_weight,dec1
+p_dec1_bias,dec1
+dec1,join1
+skip1,join1
+join1,norm1
+p_norm1_average,norm1
+p_norm1_gamma,norm1
+p_norm1_beta,norm1
+
