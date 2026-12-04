@@ -2,9 +2,14 @@
 Here you can find a LBN graph generator that builds instance tasks based on data about possible formats, conversions and operator implementations. Also presented here are some instances built using the LBN generator.
 
 ## Content
-1. 
-2.
-3.
+1. `Operators Lib/` — a library of operator implementations (IDAGs) stored as CSV files.
+2. `README.md` — project documentation describing structures and usage instructions.
+3. `conversion.csv` — a table of allowed format conversions between operators.
+4. `formats.csv` — a reference of data formats (mapping to NPU memory types).
+5. `generator.py` — a script for automatically assembling an OPDAG based on specified structures.
+6. `generator_settings.txt` — a configuration file (seed, output directory, list of structures).
+7. `high-level.csv` — a reference example of a high-level graph (Transformer graph).
+8. `visualize_graph.py` — a script for visualizing the generated graph (builds a DAG and prints statistics).
 
 ## Structures
 Let's define several basic structures from which the generator will assemble the final graph.
